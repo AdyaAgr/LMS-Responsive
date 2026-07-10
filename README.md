@@ -1,1 +1,1 @@
-# LMS-Responsive
+# LMS-Responsive-TABLET
